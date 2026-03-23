@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>P01 - Style Guide Template</title>
+  <link href="css/main.css" rel="stylesheet">
+</head>
+
+<body class="style-guide">
+  
+  <header>
+    <h1>P03 - Style Guide Template</h1>
+    <p>A template you can use to start building out your own style guides with.</p>
+    
+    <nav class="nav-container">        
+      <a class="main-nav" href="#interactive_elements">Interactive Elements</a>
+      <a class="main-nav" href="#text_elements">Text Elements</a>
+      <a class="main-nav" href="#combined_elements">Combined Elements</a>
+      <a class="main-nav" href="portfolio.html">Portfolio</a>
+    </nav>
+    
+  </header>
+  <!-- INTERACTIVE ELEMENTS SECTION // -->
+  <section id="interactive_elements">
+    <h2>Interactive Elements</h2>
+    <!--In-text link-->
+    <section class="element">
+      <h3>In-text link</h3>
+      <h4>Name:body-link</h4>
+      <h4>CSS selector:</h4>
+      <p>.body-link</p>
+      <h4>Sample code:</h4>
+      <code>&lt;p&gt;This is an &lt;a class="body-link" href="#"&gt;in-text link&lt;span class="material-symbols-outlined"&gt;arrow_outward&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;</code>
+      <h4>Rendered element:</h4>
+      <p>This is an <a class="body-link" href="#interactive_elements">in-text link<span class="material-symbols-outlined">arrow_outward</span></a></p>
+    </section>
+    
+    
+    <!-- Navigation Link -->
+    <section class="element">
+      <h3>Navigation Link</h3>
+      <h4>Name:button-nav</h4>
+      <h4>CSS selector:</h4>
+      <p>.button-nav</p>
+      <h4>Sample code:</h4>
+      <code>&lt;a href="#" class="button-nav"&gt;Button Link&lt;/a&gt;</code>
+      <h4>Rendered element:</h4>
+      <a class="button-nav" href="#">Button Link</a>
+    </section>
+    
+    <!--Image as a Link demo-->
+    <section class="element">
+      <h3>Image as a Link</h3>
+      <h4>Name: thumbnail</h4>
+      <h4>CSS selector:</h4>
+      <p>.img-container<br>.img-base<br>.img-hover</p>
+      <h4>Sample code:</h4>
+      <code>&lt;figure&gt;<br>
+        &lt;img class="thumbnail" src="img/other.jpg" alt="An unkown pokemon"&gt;<br>
+        &lt;figcaption&gt;An unkown pokemon.&lt;/figcaption&gt;<br>
+        &lt;/figure&gt;
+      </code>
+      
+      <h4>Rendered element:</h4>
+      <figure>
+        <div class="img-container">
+          <img src="img/StrawberryCake.jpg" class="img-base" alt="Strawberry Cake Exterior">
+          <img src="img/StrawberryCakeLayer.jpg" class="img-hover" alt="Strawberry Cake Interior Slice">
+        </div>
+        <figcaption>Strawberry Mousse Cake</figcaption>
+      </figure>
+    </section>
+    
+  </section>
+  <!-- // INTERACTIVE ELEMENTS SECTION -->
+  
+  
+  <!-- TEXT ELEMENTS SECTION // -->
+  <section id="text_elements">
+    <h2>Text Elements</h2>
+    
+    <!--Four levels of heading demo-->
+    <section class="element">
+      <h3>Headings</h3>
+      <h4>Name: section-title</h4>
+      <h4>CSS selector:</h4>
+      <p>.section-title</p>
+      <p><strong>Sample code:</strong></p>
+      <code>&lt;h1 class="section-title"&gt;1st Level of Heading&lt;/h1&gt;</code><br>
+      <p><strong>Rendered element:</strong></p>
+      <h1 class="section-title">1st Level of Heading, section title</h1>
+      <h2></h2>
+      <h3></h3>
+      
+      <h4>Name: heading</h4>
+      <h4>CSS selector:</h4>
+      <p>.heading</p>
+      <p><strong>Sample code:</strong></p>
+      <code>&lt;h2 class="heading"&gt;2nd Level of Heading&lt;/h2&gt;</code><br>
+      <p><strong>Rendered element:</strong></p>
+      <h2 class="heading">2nd Level of Heading, section text</h2>
+      
+      <h3></h3>
+      <h4>Name: sub-heading</h4>
+      <h4>CSS selector:</h4>
+      <p>sub-heading</p>
+      <p><strong>Sample code:</strong></p>
+      <code>&lt;h3 class="sub-heading"&gt;3rd Level of Heading&lt;/h3&gt;</code><br>
+      <p><strong>Rendered element:</strong></p>
+      <h3 class="sub-heading">3rd Level of Heading, product name</h3>
+      
+      <h4>Name: body-header</h4>
+      <h4>CSS selector:</h4>
+      <p>.body-header</p>
+      <h4>Sample code:</h4>
+      <code>&lt;h4 class="body-header"&gt;4th Level of Heading&lt;/h4&gt;</code>
+      <h4>Rendered element:</h4>
+      <h4 class="body-header">4th Level of Heading, product body</h4>
+    </section>
+    
+    <!--Paragraph demo-->
+    <section class="element">
+      <h3>Paragraphs</h3>
+      <h4>Name:body-text</h4>
+      <h4>CSS selector:</h4>
+      <p>p</p>
+      <h4>Sample code:</h4>
+      <code>&lt;p&gt;A paragraph&lt;/p&gt;</code>
+      <h4>Rendered element:</h4>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+    </section>
+    
+    <section class="element">
+      <h3>Numbered Lists</h3>
+      <h4>Name: list</h4>
+      <h4>CSS selector:</h4>
+      <p>ul</p>
+      <h4>Sample code:</h4>
+      <code>&lt;ol class="order-note"&gt;<br>
+        &lt;li&gt;Figma&lt;/li&gt;<br>
+        &lt;/ol&gt;
+      </code>
+      <h4>Rendered element:</h4>
+      <ul>
+        <li>Figma</li>
+        <li>Photoshop</li>
+      </ul>
+    </section>
+    
+  </section>
+  <!-- // TEXT ELEMENTS SECTION -->
+  
+  
+  <!-- COMBINED ELEMENTS SECTION // -->
+  <section id="combined_elements">
+    <h2>Combined Elements</h2>
+    <!--Navigation Tab-->
+    <section class="element">
+      <h3>Main Navigation</h3>
+      <h4>Name: nav-bar</h4>
+      <h4>CSS selector:</h4>
+      <p>.nav-container<br>.main-nav</p>
+      <h4>Sample code:</h4>
+      <code>&lt;div class="nav-container"&gt;<br>
+        &lt;div class="brand-group"&gt;<br>
+        &lt;h1 class="title"&gt;Kimi Zhang&lt;/h1&gt;<br>
+        &lt;img class="logo" src="img/icon.png" alt="cake icon"&gt;<br>
+        &lt;/div&gt;<br>
+        &lt;nav class="nav-links"&gt;<br>
+        &lt;a class="main-nav" href="index.html"&gt;Home&lt;/a&gt;<br>
+        &lt;a class="main-nav" href="product-listing.html"&gt;Cakes&lt;/a&gt;<br>
+        &lt;a class="main-nav" href="#"&gt;About&lt;/a&gt;<br>
+        &lt;a href="checkout.html" class="bag-link"&gt;<br>
+        &lt;span class="material-symbols-outlined"&gt;shopping_bag&lt;/span&gt;<br>
+        &lt;/a&gt;<br>
+        &lt;/nav&gt;<br>
+        &lt;/div&gt;<br>
+      </code>
+      <h4>Rendered element:</h4>
+      <div class="nav-container">
+        <div class="brand-group">
+          <img class="logo" src="img/icon.png" alt="cake icon">
+          <h1 class="title">Kimi</h1>
+        </div>
+        <nav class="nav-links">
+          <a class="main-nav" href="index.html">StyleGuide</a>
+          <a class="main-nav" href="portfolio.html">Home</a>
+          <a class="main-nav" href="#">Projects</a>
+          <a class="main-nav" href="#">Contact</a>
+        </nav>
+      </div>
+    </section>
+    
+    <section class="element">
+      <h2></h2>
+      <h3>Project Listing</h3>
+      <h4>Name: item-display</h4>
+      <h4>CSS selector:</h4>
+      <p>.project-card</p>
+      <h4>Sample code:</h4>
+      <code>
+        &lt;div class="product-list"&gt;<br>
+        &lt;div class="img-container"&gt;<br>
+        &lt;img src="img/ChocolateLoafCake.jpg" class="img-base" alt="Chocolate Cake Exterior"&gt;<br>
+        &lt;img src="img/ChocolateCakeLayer.jpg" class="img-hover" alt="Chocolate Cake Interior Slice"&gt;<br>
+        &lt;/div&gt;<br>
+        &lt;h3 class="product-name"&gt;Rich Chocolate Loaf Cake&lt;/h3&gt;<br>
+        &lt;p class="ingredients"&gt;chocolate chiffon cake, chocolateganache, creamy mascarpone, cocoa powder&lt;/p&gt;<br>
+        &lt;p class="price"&gt;$30~80&lt;/p&gt;<br>
+        &lt;a class="button-nav" href="#"&gt;Detail&lt;/a&gt;<br>
+        &lt;/div&gt;
+      </code>
+      <h4>Rendered element:</h4>
+      <article class="project-card">
+        <a href="web-project.html" class="project-card-link">
+          <img src="img/web-dev-hero.jpg" alt="Screenshot of My Project">
+          <div class="project-card-body">
+            <h2>Project Title</h2>
+            <p class="project-description">A one sentence description of what this project does.</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <span class="project-link">Explore →</span>
+          </div>
+        </a>
+      </article>
+    </section>
+    
+    
+  </section>
+  <!-- // COMBINED ELEMENTS SECTION -->
+  
+  
+  <section id="branding-element">
+    <h2>Brand Components</h2>
+    <h3>Typography</h3>
+    <p class="title-font">Title Font</p>
+    <p class="title-font">ABCDEFGHIJK...</p>
+    <p class="title-font">abcdefghijk...</p>
+    <p class="body-font">Title Font</p>
+    <p class="body-font">ABCDEFGHIJK...</p>
+    <p class="body-font">abcdefghijk...</p>
+    
+    <h3>Color Palette</h3>
+    <p class="main-color">Main Color</p>
+    <p class="bg-color">Background Color</p>
+    <p class="main-font-color">Main Font Color</p>
+    <p class="sec-color">Secondary Color</p>
+    
+    <h3>Font & Color</h3>
+    <p class="main-color-comb">Kimi Zhang<br>kimi zhang</p>
+    <p class="main-color-bold-comb">Hi, I'm <br>Kimi Zhang</p>
+    <p class="bg-color-comb">Kimi Zhang<br>kimi zhang</p>
+    <p class="bg-color-bold-comb">UI/UX Designer<br>Front-end Developer</p>
+    <h3>Bio</h3>
+    <p class="bg-body-comb">I'm a UI/UX designer and front-end developer who works across the full spectrum of design and development. I apply human-computer interaction and psychology principles to uncover what people genuinely need from a product, so every decision is rooted in real human behavior rather than assumption. My process moves through research, user flows, wireframes, and high-fidelity prototypes before anything gets built, ensuring that every design choice is intentional and grounded in real user needs from the very start. I design for clarity and intention, where every interaction is considered and nothing is left to chance.</p>
+    <h3>Project Analysis</h3>
+    <h4>Steam Report</h4>
+    <p><em>Website Development & Data Visualization Design</em><br>
+      The 2024 Steam Report was a project I developed for IAT 355 Introduction to Visual Analytics at SFU, where the goal was to transform a dense gaming industry dataset into an accessible and engaging web experience. From the start, I recognized two distinct challenges I needed to balance: making complex data comprehensible at a glance, while still offering enough depth for users who wanted to explore further.<br>
+      I began by conducting exploratory data analysis to identify which comparisons would be most meaningful to a general audience, including release volume, pricing, playtime, and review scores across AAA and indie games. Before writing any code, I built wireframes in Figma to map out visualization placement and user flow. This early step allowed me to validate content order and navigation paths without committing to anything, which saved significant time during development.<br>
+      One of the most deliberate design decisions I made was to structure the layout around progressive disclosure. I wanted users to encounter high-level insights first, with more granular data gradually revealed as they scrolled. This sequencing was directly informed by what I had learned about cognitive load in HCI — people absorb information more effectively when it is introduced in layers rather than all at once.<br>
+      For the interactive visualizations, I chose D3.js and Vega-Lite for their flexibility in building responsive, data-driven graphics. I implemented hover effects and dynamic filtering so that users could control how they engaged with the data, creating a sense of discovery rather than passive observation.<br>
+      What this project taught me most is that data visualization is fundamentally a UX problem. Every layout choice and every interaction I designed existed to serve one purpose: making the data genuinely understandable for the people reading it.
+    </p>
+    <img class="img-showcase" src="img/web-dev-1.png" alt="Feature 1 screenshot">
+    <img class="img-showcase" src="img/web-dev-2.png" alt="Feature 2 screenshot">
+    <img class="img-showcase" src="img/web-dev-3.jpg" alt="Feature 3 screenshot">
+    <img class="img-showcase" src="img/web-dev-4.gif" alt="Feature 2 screenshot">
+    <h4>Emergency Preparedness for Vancouver Tenants</h4>
+    <p><em>UX Research, Interaction Design & Communication Design</em><br>This project was built around a real brief from the City of Vancouver, where tenants face unique emergency preparedness challenges because they cannot modify their living space without landlord permission. The goal was to develop a means by which tenants could prepare their living space for emergencies on their own, focusing specifically on steps they could take around their home to mitigate or reduce hazards without requiring landlord approval.<br>
+      My first responsibility was to analyze the brief carefully and identify what the actual design challenge was beneath the surface. The problem was not simply a lack of information — it was a lack of agency, and that distinction shaped every research decision I made afterward.<br>
+      I conducted secondary research to build a deeper understanding of the social and psychological context around emergency preparedness. One of the most valuable insights I uncovered was that survivor stories are significantly more effective at motivating preparedness behavior than statistics alone, because they create a personal and emotional connection that raw data simply cannot replicate. This finding shifted how I thought about the problem. It was not enough to tell people what to do — the solution needed to make people feel why it mattered.<br>
+      Bringing this insight to the team, we developed a design direction centered around a series of short-form videos inspired by Chinese cultural traditions, introducing preventative measures tenants could take to reduce hazards around their home without requiring any landlord permission. Narrowing our focus to a specific demographic allowed us to design with much greater intention and cultural sensitivity rather than producing something generic.<br>
+      My role then shifted toward communication design. I was responsible for designing the slide deck used to present our research findings, design rationale, and solution to our audience. I approached this the same way I approach any UX problem — by thinking carefully about who was receiving the information and what they needed to understand, and then structuring the content to guide them through it clearly and visually.<br>
+      I also designed a user journey map to illustrate how a tenant would discover, engage with, and respond to our video series. Mapping out the emotional highs and lows throughout that journey helped me articulate not only why our solution worked, but where future iterations could address remaining pain points. It reinforced something I continue to carry into every project: understanding how a person feels at each step of an experience is just as important as understanding what they do.
+    </p>
+    <img class="img-showcase" src="img/ux-hero.png" alt="project hero screenshot">
+    <img class="img-showcase" src="img/ux-1.png" alt="Feature 1 screenshot">
+    <img class="img-showcase" src="img/ux-2.png" alt="Feature 2 screenshot">
+    <img class="img-showcase" src="img/ux-3.png" alt="Feature 3 screenshot">
+    <img class="img-showcase" src="img/ux-4.png" alt="Feature 4 screenshot">
+    <img class="img-showcase" src="img/ux-5.png" alt="Feature 5 screenshot">
+  </section>
+  
+  <section id="citations">
+    <h2>Citations</h2>
+    
+    <ul>
+      <p>Nothing here to see yet</p>
+    </ul>
+    
+  </section>
+  
+  <footer>
+    <div class="footer-container">
+      <div class="footer-left">
+        <img class="logo" src="img/icon.png" alt="cake icon">
+        <span class="footer-brand">© Kimi Zhang 2025</span>
+      </div>
+      
+      <div class="footer-center">
+        <p class="slogan">Let's create great work together</p>
+      </div>
+      
+      <div class="footer-social">
+        <a href="#"><img src="img/phone-icon.png" alt="Phone"></a>
+        <a href="#"><img src="img/email-icon.png" alt="Email"></a>
+        <a href="#"><img src="img/git-icon.png" alt="Github"></a>
+        <a href="#"><img src="img/linkedin-icon.png" alt="Linkedin"></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
