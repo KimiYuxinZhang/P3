@@ -34,7 +34,7 @@
       <h4>Sample code:</h4>
       <code>&lt;p&gt;This is an &lt;a class="body-link" href="#"&gt;in-text link&lt;span class="material-symbols-outlined"&gt;arrow_outward&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;</code>
       <h4>Rendered element:</h4>
-      <p>This is an <a class="body-link" href="#interactive_elements">in-text link<span class="material-symbols-outlined">arrow_outward</span></a></p>
+      <p>This is an <a class="body-link" href="#interactive_elements">in-text link → </a></p>
     </section>
     
     
@@ -55,22 +55,17 @@
       <h3>Image as a Link</h3>
       <h4>Name: thumbnail</h4>
       <h4>CSS selector:</h4>
-      <p>.img-container<br>.img-base<br>.img-hover</p>
+      <p>.project-image-link</p>
       <h4>Sample code:</h4>
-      <code>&lt;figure&gt;<br>
-        &lt;img class="thumbnail" src="img/other.jpg" alt="An unkown pokemon"&gt;<br>
-        &lt;figcaption&gt;An unkown pokemon.&lt;/figcaption&gt;<br>
-        &lt;/figure&gt;
+      <code>&lt;a href="#" class="project-image-link&gt;<br>
+        &lt;src="img/web-dev-hero.jpg" alt="Screenshot of My Project"&gt;<br>
+        &lt;/a&gt;
       </code>
       
       <h4>Rendered element:</h4>
-      <figure>
-        <div class="img-container">
-          <img src="img/StrawberryCake.jpg" class="img-base" alt="Strawberry Cake Exterior">
-          <img src="img/StrawberryCakeLayer.jpg" class="img-hover" alt="Strawberry Cake Interior Slice">
-        </div>
-        <figcaption>Strawberry Mousse Cake</figcaption>
-      </figure>
+      <a href="#" class="project-image-link">
+        <img src="img/web-dev-hero.jpg" alt="Screenshot of My Project">
+      </a>
     </section>
     
   </section>
@@ -166,14 +161,13 @@
       <code>&lt;div class="nav-container"&gt;<br>
         &lt;div class="brand-group"&gt;<br>
         &lt;h1 class="title"&gt;Kimi Zhang&lt;/h1&gt;<br>
-        &lt;img class="logo" src="img/icon.png" alt="cake icon"&gt;<br>
+        &lt;img class="logo" src="img/icon.png" alt="cloud icon"&gt;<br>
         &lt;/div&gt;<br>
         &lt;nav class="nav-links"&gt;<br>
-        &lt;a class="main-nav" href="index.html"&gt;Home&lt;/a&gt;<br>
-        &lt;a class="main-nav" href="product-listing.html"&gt;Cakes&lt;/a&gt;<br>
-        &lt;a class="main-nav" href="#"&gt;About&lt;/a&gt;<br>
-        &lt;a href="checkout.html" class="bag-link"&gt;<br>
-        &lt;span class="material-symbols-outlined"&gt;shopping_bag&lt;/span&gt;<br>
+        &lt;a class="main-nav" href="index.html"&gt;StyleGuide&lt;/a&gt;<br>
+        &lt;a class="main-nav" href="portfolio.html"&gt;Home&lt;/a&gt;<br>
+        &lt;a class="main-nav" href="#"&gt;Projects&lt;/a&gt;<br>
+        &lt;a class="main-nav" href="#"&gt;Contacts&lt;/a&gt;<br>
         &lt;/a&gt;<br>
         &lt;/nav&gt;<br>
         &lt;/div&gt;<br>
@@ -181,7 +175,7 @@
       <h4>Rendered element:</h4>
       <div class="nav-container">
         <div class="brand-group">
-          <img class="logo" src="img/icon.png" alt="cake icon">
+          <img class="logo" src="img/icon.png" alt="cloud icon">
           <h1 class="title">Kimi</h1>
         </div>
         <nav class="nav-links">
@@ -201,16 +195,21 @@
       <p>.project-card</p>
       <h4>Sample code:</h4>
       <code>
-        &lt;div class="product-list"&gt;<br>
-        &lt;div class="img-container"&gt;<br>
-        &lt;img src="img/ChocolateLoafCake.jpg" class="img-base" alt="Chocolate Cake Exterior"&gt;<br>
-        &lt;img src="img/ChocolateCakeLayer.jpg" class="img-hover" alt="Chocolate Cake Interior Slice"&gt;<br>
+        &lt;article class="project-card"&gt; <br>
+        &lt;a href="web-project.html" class="project-card-link"&gt;<br>
+        &lt;img src="img/web-dev-hero.jpg" alt="Screenshot of My Project"&gt;<br>
+        &lt;div class="project-card-body"&gt;<br>
+        &lt;h2&gt;Project Title&lt;/h2&gt;<br>
+        &lt;p class="project-description"&gt;A one sentence description of what this project does.&lt;/p&gt;<br>
+        &lt;div class="project-tags"&gt;<br>
+        &lt;span class="tag"&gt;HTML&lt;/span&gt;<br>
+        &lt;span class="tag"&gt;CSS&lt;/span&gt;<br>
+        &lt;span class="tag"&gt;JavaScript&lt;/span&gt;<br>
         &lt;/div&gt;<br>
-        &lt;h3 class="product-name"&gt;Rich Chocolate Loaf Cake&lt;/h3&gt;<br>
-        &lt;p class="ingredients"&gt;chocolate chiffon cake, chocolateganache, creamy mascarpone, cocoa powder&lt;/p&gt;<br>
-        &lt;p class="price"&gt;$30~80&lt;/p&gt;<br>
-        &lt;a class="button-nav" href="#"&gt;Detail&lt;/a&gt;<br>
-        &lt;/div&gt;
+        &lt;span class="body-link"&gt;Explore →&lt;/span&gt;<br>
+        &lt;/div&gt;<br>
+        &lt;/a&gt;<br>
+        &lt;/article&gt;
       </code>
       <h4>Rendered element:</h4>
       <article class="project-card">
@@ -224,12 +223,63 @@
               <span class="tag">CSS</span>
               <span class="tag">JavaScript</span>
             </div>
-            <span class="project-link">Explore →</span>
+            <span class="body-link">Explore →</span>
           </div>
         </a>
       </article>
     </section>
     
+    <!-- Social media sidebar  -->
+    <section class="element">
+      <h3>Social Media Sidebar</h3>
+      <h4>Name: vertical-social-bar</h4>
+      <h4>CSS selector:</h4>
+      <p>.vertical-social-bar</p>
+      <h4>Sample code:</h4>
+      <code>
+        &lt;div class="vertical-social-bar" aria-label="Social links"&gt;<br>
+        &lt;a href="#"&gt;&lt;img src="img/phone-icon.png" alt="Phone"&gt;&lt;/a&gt;<br>
+        &lt;a href="#"&gt;&lt;img src="img/email-icon.png" alt="Email"&gt;&lt;/a&gt;<br>
+        &lt;a href="#"&gt;&lt;img src="img/git-icon.png" alt="Github"&gt;&lt;/a&gt;<br>
+        &lt;a href="#"&gt;&lt;img src="img/linkedin-icon.png" alt="Linkedin"&gt;&lt;/a&gt;<br>
+        &lt;/div&gt;
+      </code>
+      <h4>Rendered element:</h4>
+      <div class="vertical-social-bar" aria-label="Social links">
+        <a href="#"><img src="img/phone-icon.png" alt="Phone"></a>
+        <a href="#"><img src="img/email-icon.png" alt="Email"></a>
+        <a href="#"><img src="img/git-icon.png" alt="Github"></a>
+        <a href="#"><img src="img/linkedin-icon.png" alt="Linkedin"></a>
+      </div>
+    </section>
+    
+    <!-- Detail Group-->
+    <section class="element">
+      <h1></h1>
+      <h2></h2>
+      <h3>Detail Group</h3>
+      <h4>Name: Project Details</h4>
+      <h4>CSS selector:</h4>
+      <p>.project-highlights, .highlight-col</p>
+      <h4>Sample code:</h4>
+      <code>
+        &lt;section class="project-highlights"&gt;<br>
+          &lt;div class="highlight-col"&gt;<br>
+            &lt;h3&gt;Tools Used&lt;/h3&gt;<br>
+            &lt;p&gt;HTML, CSS, Vegalite, D3, Tableau&lt;/p&gt;<br>
+            &lt;a class="button-nav" href="#"&gt;View Repo&lt;/a&gt;<br>
+          &lt;/div&gt;<br>
+        &lt;/section&gt;
+      </code>
+      <h4>Rendered element:</h4>
+      <section class="project-highlights">
+        <div class="highlight-col">
+          <h3>Tools Used</h3>
+          <p>HTML, CSS, Vegalite, D3, Tableau</p>
+          <a class="button-nav" href="#">View Repo</a>
+        </div>
+      </section>
+    </section>
     
   </section>
   <!-- // COMBINED ELEMENTS SECTION -->
