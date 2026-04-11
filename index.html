@@ -5,108 +5,151 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Kimi's Portfolio</title>
-    <link href="css/main.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/component.css">
+    <link rel="stylesheet" href="css/main.css">
 </head>
 
 <body>
-    <div class="nav-container">
-        <div class="brand-group">
-            <img class="logo" src="img/icon.png" alt="cake icon">
-            <h1 class="title">Kimi</h1>
+    <header>
+        <div class="nav-container">
+            <div class="brand-group">
+                <img class="logo" src="img/icon.png" alt="Kimi Zhang logo">
+                <span class="title">Kimi</span>
+            </div>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a class="main-nav" href="index.html">Home</a>
+                <div class="nav-dropdown">
+                    <a class="main-nav" href="#">Projects ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="web-project.html">Steam Report</a>
+                        <a href="ux-project.html">Emergency Preparedness</a>
+                    </div>
+                </div>
+                <a class="main-nav" href="#contact-section">Contact</a>
+            </nav>
         </div>
-        <nav class="nav-links">
-            <a class="main-nav" href="style-guide.html">StyleGuide</a>
-            <a class="main-nav" href="index.html">Home</a>
-            <a class="main-nav" href="#project-section">Projects</a>
-            <a class="main-nav" href="#contact-section">Contact</a>
-        </nav>
-    </div>
-    <section class="portfolio-hero">
-        <div class="portfolio-hero-text">
-            <h1>Kimi Zhang</h1>
-            <h2>UI/UX Designer · Front-End Developer</h2>
-            <p>I works across the full spectrum of design and development. I apply human-computer interaction and psychology principles to uncover what people genuinely need from a product, so every decision is rooted in real human behavior rather than assumption. My process moves through research, user flows, wireframes, and high-fidelity prototypes before anything gets built, ensuring that every design choice is intentional and grounded in real user needs from the very start. I design for clarity and intention, where every interaction is considered and nothing is left to chance.</p>
+    </header>
+
+    <main id="main-content">
+        <section class="portfolio-hero">
+            <div class="portfolio-hero-text">
+                <h1>Kimi Zhang</h1>
+                <h2>UI/UX Designer · Front-End Developer</h2>
+                <p>I works across the full spectrum of design and development. I apply human-computer interaction and psychology principles to uncover what people genuinely need from a product, so every decision is rooted in real human behavior rather than assumption. My process moves through research, user flows, wireframes, and high-fidelity prototypes before anything gets built, ensuring that every design choice is intentional and grounded in real user needs from the very start. I design for clarity and intention, where every interaction is considered and nothing is left to chance.</p>
+            </div>
+            
+        </section>
+        <!--  progress bar -->
+        <div class="scroll-progress-bar" role="progressbar" aria-label="Page scroll progress">
+            <div class="scroll-progress-fill" id="scrollFill"></div>
+            <span class="scroll-progress-label" id="scrollLabel">0%</span>
         </div>
         
-    </section>
-    <!--  progress bar -->
-    <div class="scroll-progress-bar">
-        <div class="scroll-progress-fill" id="scrollFill"></div>
-        <span class="scroll-progress-label" id="scrollLabel">0%</span>
-    </div>
-    
-    <!-- Social median sidebar  -->
-    <div class="social-sidebar" aria-label="Social links">
-        <a href="#"><img src="img/phone-icon.png" alt="Phone"></a>
-        <a href="#"><img src="img/email-icon.png" alt="Email"></a>
-        <a href="#"><img src="img/git-icon.png" alt="Github"></a>
-        <a href="#"><img src="img/linkedin-icon.png" alt="Linkedin"></a>
-    </div>
-    
-    <section id="project-section">
-        <p class="project-section-label">Portfolio</p>
-        <h1>Project</h1>
-        <div class="project-grid">
-            <article class="project-card">
-                <a href="web-project.html" class="project-card-link">
-                    <img src="img/web-dev-hero.jpg" alt="Screenshot of My Project">
-                    <div class="project-card-body">
-                        <h2>Steam Report</h2>
-                        <p class="project-description">An interactive website that transforms complex gaming industry data into a clear, user-driven visual experience.</p>
-                        <div class="project-tags">
-                            <span class="tag">HTML</span>
-                            <span class="tag">CSS</span>
-                            <span class="tag">Vegalite</span>
-                            <span class="tag">D3</span>
-                            <span class="tag">Tableau</span>
-                        </div>
-                        <span class="body-link">Explore →</span>
-                    </div>
-                </a>
-            </article>
-            <article class="project-card">
-                <a href="ux-project.html" class="project-card-link">
-                    <img src="img/ux-small.png" alt="Screenshot of My Project">
-                    <div class="project-card-body">
-                        <h2>Emergency Preparedness for Vancouver Tenants</h2>
-                        <p class="project-description">A research-driven design solution that uses culturally informed storytelling to motivate real behavior change in users.</p>
-                        <div class="project-tags">
-                            <span class="tag">Figma</span>
-                            <span class="tag">Secondary Research</span>
-                            <span class="tag">Problem Framing</span>
-                        </div>
-                        <span class="body-link">Explore →</span>
-                    </div>
-                </a>
-            </article>
+        <!-- Social median sidebar  -->
+        <div class="social-sidebar" role="navigation" aria-label="Social links">
+            <a href="tel:+11234567890" aria-label="Phone: +1 (123) 456-7890">
+                <img src="img/phone-icon.png" alt="Phone">
+                <span class="tooltiptext">+1 (123) 456-7890</span>
+            </a>
+            <a href="mailto:yza651@sfu.ca" aria-label="Email: yza651@sfu.ca">
+                <img src="img/email-icon.png" alt="Email">
+                <span class="tooltiptext">yza651@sfu.ca</span>
+            </a>
+            <a href="https://github.com/KimiYuxinZhang/IAT339-P2/tree/main"><img src="img/git-icon.png" alt="Github"></a>
+            <a href="https://www.linkedin.com/in/kimi-zhang-1b7171261"><img src="img/linkedin-icon.png" alt="Linkedin"></a>
         </div>
-    </section>
-    
-    <section id="contact-section">
-        <h2>Let us create</h2>
-        <h1>Extraordinary Experiences</h1>
-        <p class="contact-section-desc">Let's talk about how to turn ideas into reality.</p>
-        <a class="button-nav" href="#" download>Download Resume</a>
-    </section>
-    
+        
+        <section id="project-section" aria-labelledby="projects-heading">
+            <p class="project-section-label">Portfolio</p>
+            <h2 id="projects-heading">Project</h2>
+            <div class="project-grid">
+                <article class="project-card" aria-label="Steam Report project">
+                    <a href="web-project.html" class="project-card-link">
+                        <img 
+                            src="img/web-dev-hero-1-sm.jpg" 
+                            alt="Screenshot of Steam Report project" 
+                            loading="lazy"
+                            width="400" height="300">
+                        <div class="project-card-body">
+                            <h2>Steam Report</h2>
+                            <p class="project-description">An interactive website that transforms complex gaming industry data into a clear, user-driven visual experience.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">Vegalite</span>
+                                <span class="tag">D3</span>
+                                <span class="tag">Tableau</span>
+                            </div>
+                            <span class="body-link">Explore →</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="project-card" aria-label="Emergency Preparedness UX project">
+                    <a href="ux-project.html" class="project-card-link">
+                        <img src="img/ux-small.jpg" alt="Screenshot of Emergency Preparedness project" loading="lazy" width="400" height="300">
+                        <div class="project-card-body">
+                            <h2>Emergency Preparedness for Vancouver Tenants</h2>
+                            <p class="project-description">A research-driven design solution that uses culturally informed storytelling to motivate real behavior change in users.</p>
+                            <div class="project-tags">
+                                <span class="tag">Figma</span>
+                                <span class="tag">Secondary Research</span>
+                                <span class="tag">Problem Framing</span>
+                            </div>
+                            <span class="body-link">Explore →</span>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+        
+        <section id="contact-section" aria-labelledby="contact-heading">
+            <p class="contact-eyebrow" id="contact-heading">Let us create</p>
+            <h2 class="display-title">Extraordinary Experiences</h2>
+            <p class="contact-section-desc">Let's talk about how to turn ideas into reality.</p>
+            <!-- Social median horizontal bar  -->
+            <div class="horizontal-social-bar" role="navigation" aria-label="Social links">
+                <a href="tel:+11234567890" aria-label="Phone: +1 (123) 456-7890">
+                    <img src="img/phone-icon.png" alt="Phone">
+                    <span class="tooltiptext">+1 (123) 456-7890</span>
+                </a>
+                <a href="mailto:yza651@sfu.ca" aria-label="Email: yza651@sfu.ca">
+                    <img src="img/email-icon.png" alt="Email">
+                    <span class="tooltiptext">yza651@sfu.ca</span>
+                </a>
+                <a href="https://github.com/KimiYuxinZhang/IAT339-P2/tree/main"><img src="img/git-icon.png" alt="Github"></a>
+                <a href="https://www.linkedin.com/in/kimi-zhang-1b7171261"><img src="img/linkedin-icon.png" alt="Linkedin"></a>
+            </div>
+            <a class="button-nav" href="#" download>Download Resume</a>
+        </section>
+    </main>
     <footer>
         <div class="footer-container">
             <div class="footer-left">
-                <img class="logo" src="img/icon.png" alt="cake icon">
+                <img class="logo" src="img/icon.png" alt="Kimi Zhang logo">
                 <span class="footer-brand">© Kimi Zhang 2025</span>
             </div>
             
             <div class="footer-center">
                 <p class="slogan">Let's create great work together</p>
+                <nav class="footer-nav">
+                  <ul>
+                    <li><a class="body-link" href="style-guide.html">Style Guide →</a></li>
+                    <li><a class="body-link" href="citation.html">Citation →</a></li>
+                    <li><a class="body-link" href="https://github.com/KimiYuxinZhang/P3">Github →</a></li>
+                  </ul>
+                </nav>
             </div>
             
-            <div class="footer-social">
+            <div class="footer-social" role="navigation" aria-label="Social media links">
                 <a href="#"><img src="img/phone-icon.png" alt="Phone"></a>
                 <a href="#"><img src="img/email-icon.png" alt="Email"></a>
-                <a href="#"><img src="img/git-icon.png" alt="Github"></a>
-                <a href="#"><img src="img/linkedin-icon.png" alt="Linkedin"></a>
+                <a href="https://github.com/KimiYuxinZhang/P3"><img src="img/git-icon.png" alt="Github"></a>
+                <a href="www.linkedin.com/in/kimi-zhang-1b7171261"><img src="img/linkedin-icon.png" alt="Linkedin"></a>
             </div>
         </div>
     </footer>
+
+    <script src="js/scroll-progress.js" defer></script>
 </body>
 </html>

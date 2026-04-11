@@ -5,125 +5,181 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Steam Report</title>
-    <link href="css/main.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/component.css">
+    <link rel="stylesheet" href="css/main.css">
 </head>
 
 <body>
-    <div class="nav-container">
-        <div class="brand-group">
-            <img class="logo" src="img/icon.png" alt="cake icon">
-            <h1 class="title">Kimi</h1>
+    <header>
+        <div class="nav-container">
+            <div class="brand-group">
+                <img class="logo" src="img/icon.png" alt="Kimi Zhang logo">
+                <span class="title">Kimi</span>
+            </div>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a class="main-nav" href="index.html">Home</a>
+                <div class="nav-dropdown">
+                    <a class="main-nav" href="#">Projects ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="web-project.html">Steam Report</a>
+                        <a href="ux-project.html">Emergency Preparedness</a>
+                    </div>
+                </div>
+                <a class="main-nav" href="index.html#contact-section">Contact</a>
+            </nav>
         </div>
-        <nav class="nav-links">
-            <a class="main-nav" href="style-guide.html">StyleGuide</a>
-            <a class="main-nav" href="index.html">Home</a>
-            <a class="main-nav" href="#">Projects</a>
-            <a class="main-nav" href="#">Contact</a>
-        </nav>
-    </div>
-    <!-- Hero -->
-    <section class="project-page-hero">
-      <img src="img/web-dev-hero.jpg" alt="Project screenshot">
-      <div class="project-page-hero-text">
-        <h1>Steam Report</h1>
-        <p>Website Development & Visualization Design Project</p>
-      </div>
-    </section>
+    </header>
 
-    <!-- Details group -->
-    <section class="project-highlights">
-      <div class="highlight-col">
-        <h3>Tools Used</h3>
-        <p>HTML, CSS, Vegalite, D3, Tableau</p>
-        <a class="button-nav" href="#">View Repo</a>
-      </div>
-      <div class="highlight-col">
-        <h3>Timeline</h3>
-        <p>4 weeks, completed December 2024</p>
-        <p>Collaborated with Zilin Zhang - Data Analyst, Website Designer/Developer, Information Designer </p>
-      </div>
-      <div class="highlight-col">
-        <h3>My Role</h3>
-        <p>Data Analyst, Data Visualization Designer, UX/UI Designer</p>
-        <a class="button-nav" href="https://kimi-gingercat.github.io/steam.html">Live Site</a>
-      </div>
-    </section>
+    <main id="main-content">
+        <!-- Scroll progress bar -->
+        <div class="scroll-progress-bar" role="progressbar" aria-label="Page scroll progress">
+            <div class="scroll-progress-fill" id="scrollFill"></div>
+            <span class="scroll-progress-label" id="scrollLabel">0%</span>
+        </div>
 
-    <hr class="featurette-divider">
+        <!-- Hero -->
+        <section class="project-page-hero" aria-labelledby="project-title">
+        <img src="img/web-dev-hero.jpg" alt="Project screenshot"
+            srcset="img/web-dev-hero-1-sm.jpg 480w,
+                img/web-dev-hero-2-md.jpg 800w,
+                img/web-dev-hero.jpg 1200w"
+            sizes="100vw">
+        <div class="project-page-hero-text">
+            <h1 id="project-title">Steam Report</h1>
+            <p>Website Development & Visualization Design Project</p>
+        </div>
+        </section>
 
-    <!-- Project Summary -->
-    <section class="featurette">
-      <div class="featurette-text">
-        <h2>The Challenge</h2>
-        <p>The 2024 Steam Report was a project I developed for Introduction to Visual Analytics course at SFU, where the goal was to transform a dense gaming industry dataset into an accessible and engaging web experience. </p>
-        <p>From the start, I recognized two distinct challenges I needed to balance: <span class="feature-text">making complex data comprehensible at a glance, while still offering enough depth for users who wanted to explore further.</span></p>
-      </div>
-      <div class="featurette-image">
-        <img src="img/web-dev-1.png" alt="Feature 1 screenshot">
-      </div>
-    </section>
+        <!-- Details group -->
+        <section class="project-highlights" aria-label="Project details">
+        <div class="highlight-col">
+            <h2>Tools Used</h2>
+            <p>HTML, CSS, Vegalite, D3, Tableau</p>
+            <a class="button-nav" href="https://github.com/Kimi-Gingercat/Kimi-Gingercat.github.io">View Repo</a>
+        </div>
+        <div class="highlight-col">
+            <h2>Timeline</h2>
+            <p>4 weeks, completed December 2024</p>
+            <p>Collaborated with Zilin Zhang - Data Analyst, Website Designer/Developer, Information Designer </p>
+        </div>
+        <div class="highlight-col">
+            <h2>My Role</h2>
+            <p>Data Analyst, Data Visualization Designer, UX/UI Designer</p>
+            <a class="button-nav" href="https://kimi-gingercat.github.io/steam.html">Live Site</a>
+        </div>
+        </section>
 
-    <hr class="featurette-divider">
+        <hr class="featurette-divider">
 
-    <section class="featurette featurette-reverse">
-      <div class="featurette-text">
-        <h2>Planning the Structure. <span class="featurette-muted">Data Analysis & Wireframing</span></h2>
-        <p>I began by conducting exploratory data analysis to identify which comparisons would be most meaningful to a general audience, including release volume, pricing, playtime, and review scores across AAA and indie games. Before writing any code, I built wireframes in Figma to map out visualization placement and user flow. This early step allowed me to validate content order and navigation paths without committing to anything, which saved significant time during development.</p>
-      </div>
-      <div class="featurette-image">
-        <img src="img/web-dev-2.png" alt="Feature 2 screenshot">
-      </div>
-    </section>
+        <!-- Project Detail Section -->
+        <section class="featurette featurette-top" aria-labelledby="context-heading">
+        <div class="featurette-text">
+            <h2 id="context-heading">Context</h2>
+            <p>The project was created as part of Introduction to Visual Analytics at SFU's School of Interactive Arts and Technology, a course focused on the principles and practice of visual analytics. The course challenged students to <span class="feature-text">apply visual analytics principles to a real dataset and present findings in a format accessible to a non-specialist audience. </span></p>
+        </div>
+        <div class="featurette-text">
+            <h2>Project Overview</h2>
+            <p>The 2024 Steam Report is an <span class="feature-text">interactive data visualization website</span> that presents a comprehensive breakdown of the PC gaming landscape in 2024. The objective was to take a large, complex dataset and transform it into a series of clear, engaging, and explorable visualizations that allow anyone curious about the industry — from casual players to people with a deeper interest in gaming trends — to uncover what they want to know about the gaming industry from any aspect that interests them, whether it is release volume, pricing, average playtime, or review scores.</p>
+        </div>
+        </section>
 
-    <hr class="featurette-divider">
+        <hr class="featurette-divider">
 
-    <section class="featurette">
-      <div class="featurette-text">
-        <h2>Designing for Comprehension. <span class="featurette-muted">Layout & Visual Hierarchy.</span></h2>
-        <p>I structured the layout around progressive disclosure to ensure users encounter high-level insights first, with more granular data gradually revealed as they scrolled. This sequencing was directly informed by what I had learned about cognitive load in HCI — people absorb information more effectively when it is introduced in layers rather than all at once.</p>
-      </div>
-      <div class="featurette-image">
-        <img src="img/web-dev-3.jpg" alt="Feature 3 screenshot">
-      </div>
-    </section>
+        <section class="featurette" aria-labelledby="challenge-heading">
+        <div class="featurette-text">
+            <h2 id="challenge-heading">The Challenge</h2>
+            <p>One of the more difficult problems I encountered was <span class="feature-text">balancing interactivity with informational depth.</span> Since the project was aimed at being a public-facing resource, presenting too much data or too many graphs risked overwhelming users, while too many simultaneous interactive elements could create confusion rather than clarity, leaving users unsure where to look or what each interaction was meant to reveal. I resolved this by tying each interactive feature back to a specific question I anticipated the audience would ask, which gave every interaction a clear purpose and made the experience feel guided rather than overwhelming. Another challenge was maintaining visual consistency across charts built with different libraries, since D3.js and Vega-Lite each have their own default styling conventions. Aligning them to a single coherent visual language required significant custom styling work that I had not initially accounted for in the timeline.</p>
+        </div>
+        <div class="featurette-image">
+            <figure>
+                <img src="img/web-dev-1.png" alt="Screenshot of steam dataset used in the project for analysis" loading="lazy">
+                <figcaption>Steam dataset used for analysis</figcaption>
+            </figure>
+        </div>
+        </section>
 
-    <hr class="featurette-divider">
-    
-    <section class="featurette featurette-reverse">
-      <div class="featurette-text">
-        <h2>Building Interactivity. <span class="featurette-muted">Interactive Visualization Design.</span></h2>
-        <p>For the interactive visualizations, I chose D3.js and Vega-Lite for their flexibility in building responsive, data-driven graphics. I implemented hover effects and dynamic filtering so that users could control how they engaged with the data, creating a sense of discovery rather than passive observation.</p>
-      </div>
-      <div class="featurette-image">
-        <img src="img/web-dev-4.gif" alt="Feature 2 screenshot">
-      </div>
-    </section>
+        <hr class="featurette-divider">
 
-    <section class="featurette">
-      <div class="featurette-text">
-        <h2>Took Away</h2>
-        <p>What this project taught me most is that data visualization is fundamentally a UX problem. Every layout choice and every interaction I designed existed to serve one purpose: making the data genuinely understandable for the people reading it.</p>
-      </div>
-    </section>
+        <section class="featurette featurette-reverse">
+        <div class="featurette-text">
+            <h2>Planning the Structure. <span class="featurette-muted">Data Analysis & Wireframing</span></h2>
+            <p>I began by conducting exploratory data analysis to identify which comparisons would be most meaningful to a general audience, including release volume, pricing, playtime, and review scores across AAA and indie games. Before putting everything into the website, I built wireframes in Figma to map out visualization placement and user flow. This allowed me to validate content order and navigation paths early, ensuring the information flowed in a way that felt natural to follow.</p>
+        </div>
+        <div class="featurette-image">
+            <figure>
+                <img src="img/web-dev-2.png" alt="Figma wireframes for Steam Report layout" loading="lazy">
+                <figcaption>Figma wireframes for page layout and user flow</figcaption>
+            </figure>
+        </div>
+        </section>
+
+        <hr class="featurette-divider">
+
+        <section class="featurette">
+        <div class="featurette-text">
+            <h2>Designing for Comprehension. <span class="featurette-muted">Layout & Visual Hierarchy.</span></h2>
+            <p>I structured the layout around progressive disclosure to ensure users encounter high-level insights first, with more granular data gradually revealed as they scrolled. This sequencing was directly informed by what I had learned about cognitive load in HCI — people absorb information more effectively when it is introduced in layers rather than all at once. I also paid close attention to visual hierarchy within each section, ensuring that the most important data point in any given visualization was immediately readable without requiring the user to interpret the full chart first.</p>
+        </div>
+        <div class="featurette-image">
+            <figure>
+                <img src="img/web-dev-3.jpg" alt="Design choice of visual hierarchy in Steam Report" loading="lazy">
+                <figcaption>Visual hierarchy applied in the final layout</figcaption>
+            </figure>
+        </div>
+        </section>
+
+        <hr class="featurette-divider">
+        
+        <section class="featurette featurette-reverse">
+        <div class="featurette-text">
+            <h2>Building Interactivity. <span class="featurette-muted">Interactive Visualization Design.</span></h2>
+            <p>For the interactive visualizations, I chose D3.js and Vega-Lite for their flexibility in building responsive, data-driven graphics. I implemented hover effects and dynamic filtering so that users could control how they engaged with the data, creating a sense of discovery rather than passive observation.</p>
+        </div>
+        <div class="featurette-image">
+            <figure>
+                <img src="img/web-dev-4.gif" alt="Animated demo of interactive filtering feature" loading="lazy">
+                <figcaption>Interactive filtering in action</figcaption>
+            </figure>
+        </div>
+        </section>
+
+        <hr class="featurette-divider">
+
+        <section class="featurette">
+        <div class="featurette-text">
+            <h2>Took Away</h2>
+            <p>The project succeeded in making a dense dataset navigable and engaging for a general audience. The progressive disclosure structure and interactive features worked well together to guide users without overwhelming them. Looking back, the biggest gap was the absence of real user testing. Layout decisions were made based on our own judgment rather than observation of real users navigating the site. If I were to continue developing this project, investing time in structured usability testing would be the first thing I would prioritize, because it is the only way to know whether the design decisions I felt confident about actually hold up in practice.</p>
+        </div>
+        </section>
+    </main>
 
     <footer>
         <div class="footer-container">
             <div class="footer-left">
-                <img class="logo" src="img/icon.png" alt="cake icon">
+                <img class="logo" src="img/icon.png" alt="Kimi Zhang logo">
                 <span class="footer-brand">© Kimi Zhang 2025</span>
             </div>
             
             <div class="footer-center">
                 <p class="slogan">Let's create great work together</p>
+                <nav class="footer-nav">
+                  <ul>
+                    <li><a class="body-link" href="style-guide.html">Style Guide →</a></li>
+                    <li><a class="body-link" href="citation.html">Citation →</a></li>
+                    <li><a class="body-link" href="https://github.com/KimiYuxinZhang/P3">Github →</a></li>
+                  </ul>
+                </nav>
             </div>
             
-            <div class="footer-social">
+            <div class="footer-social" role="navigation" aria-label="Social media links">
                 <a href="#"><img src="img/phone-icon.png" alt="Phone"></a>
                 <a href="#"><img src="img/email-icon.png" alt="Email"></a>
-                <a href="#"><img src="img/git-icon.png" alt="Github"></a>
-                <a href="#"><img src="img/linkedin-icon.png" alt="Linkedin"></a>
+                <a href="https://github.com/KimiYuxinZhang/P3"><img src="img/git-icon.png" alt="Github"></a>
+                <a href="www.linkedin.com/in/kimi-zhang-1b7171261"><img src="img/linkedin-icon.png" alt="Linkedin"></a>
             </div>
         </div>
     </footer>
+    <script src="js/scroll-progress.js" defer></script>
 </body>
 </html>

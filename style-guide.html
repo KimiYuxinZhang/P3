@@ -5,15 +5,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>P01 - Style Guide Template</title>
-  <link href="css/main.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/component.css">
+  <link rel="stylesheet" href="css/main.css">
 </head>
 
-<body class="style-guide">
+<body id="style-guide">
   
   <header>
     <h1>P03 - Style Guide Template</h1>
-    <p>A template you can use to start building out your own style guides with.</p>
-    
     <nav class="nav-container">        
       <a class="main-nav" href="#interactive_elements">Interactive Elements</a>
       <a class="main-nav" href="#text_elements">Text Elements</a>
@@ -79,40 +79,18 @@
     <!--Four levels of heading demo-->
     <section class="element">
       <h3>Headings</h3>
-      <h4>Name: section-title</h4>
-      <h4>CSS selector:</h4>
-      <p>.section-title</p>
+      <h4>Name & CSS selector: h1: section-title h2:heading h3:sub-heading h4:body-header</h4>
       <p><strong>Sample code:</strong></p>
-      <code>&lt;h1 class="section-title"&gt;1st Level of Heading&lt;/h1&gt;</code><br>
+      <code>&lt;h1 class="section-title"&gt;1st Level of Heading&lt;/h1&gt;<br>
+        &lt;h2 class="heading"&gt;2nd Level of Heading&lt;/h2&gt;<br>
+        &lt;h3 class="sub-heading"&gt;3rd Level of Heading&lt;/h3&gt;<br>
+        &lt;h4 class="body-header"&gt;4th Level of Heading&lt;/h4&gt;<br>
+      </code><br>
       <p><strong>Rendered element:</strong></p>
-      <h1 class="section-title">1st Level of Heading, section title</h1>
-      <h2></h2>
-      <h3></h3>
-      
-      <h4>Name: heading</h4>
-      <h4>CSS selector:</h4>
-      <p>.heading</p>
-      <p><strong>Sample code:</strong></p>
-      <code>&lt;h2 class="heading"&gt;2nd Level of Heading&lt;/h2&gt;</code><br>
-      <p><strong>Rendered element:</strong></p>
+      <h1>1st Level of Heading, section title</h1>
       <h2 class="heading">2nd Level of Heading, section text</h2>
-      
-      <h3></h3>
-      <h4>Name: sub-heading</h4>
-      <h4>CSS selector:</h4>
-      <p>sub-heading</p>
-      <p><strong>Sample code:</strong></p>
-      <code>&lt;h3 class="sub-heading"&gt;3rd Level of Heading&lt;/h3&gt;</code><br>
-      <p><strong>Rendered element:</strong></p>
       <h3 class="sub-heading">3rd Level of Heading, product name</h3>
-      
-      <h4>Name: body-header</h4>
-      <h4>CSS selector:</h4>
-      <p>.body-header</p>
-      <h4>Sample code:</h4>
-      <code>&lt;h4 class="body-header"&gt;4th Level of Heading&lt;/h4&gt;</code>
-      <h4>Rendered element:</h4>
-      <h4 class="body-header">4th Level of Heading, product body</h4>
+      <p class="body-header">4th Level of Heading, product body</p>
     </section>
     
     <!--Paragraph demo-->
@@ -164,10 +142,14 @@
         &lt;img class="logo" src="img/icon.png" alt="cloud icon"&gt;<br>
         &lt;/div&gt;<br>
         &lt;nav class="nav-links"&gt;<br>
-        &lt;a class="main-nav" href="style-guide.html"&gt;StyleGuide&lt;/a&gt;<br>
         &lt;a class="main-nav" href="index.html"&gt;Home&lt;/a&gt;<br>
-        &lt;a class="main-nav" href="#"&gt;Projects&lt;/a&gt;<br>
-        &lt;a class="main-nav" href="#"&gt;Contacts&lt;/a&gt;<br>
+        &lt;div class="nav-dropdown"&gt;<br>
+        &lt;a class="main-nav" href="#"&gt;Projects ▾&lt;/a&gt;<br>
+        &lt;div class="dropdown-menu"&gt;<br>
+        &lt;a href="web-project.html"&gt;Steam Report&lt;/a&gt;<br>
+        &lt;a href="ux-project.html"&gt;Emergency Preparedness&lt;/a&gt;<br>
+        &lt;/div&gt;&lt;/div&gt;<br>
+        &lt;a class="main-nav" href="#contact-section"&gt;Contacts&lt;/a&gt;<br>
         &lt;/a&gt;<br>
         &lt;/nav&gt;<br>
         &lt;/div&gt;<br>
@@ -176,19 +158,23 @@
       <div class="nav-container">
         <div class="brand-group">
           <img class="logo" src="img/icon.png" alt="cloud icon">
-          <h1 class="title">Kimi</h1>
+          <span class="title">Kimi</span>
         </div>
         <nav class="nav-links">
-          <a class="main-nav" href="style-guide.html">StyleGuide</a>
           <a class="main-nav" href="index.html">Home</a>
-          <a class="main-nav" href="#">Projects</a>
+          <div class="nav-dropdown">
+              <a class="main-nav" href="#">Projects ▾</a>
+                <div class="dropdown-menu">
+                  <a href="web-project.html">Steam Report</a>
+                  <a href="ux-project.html">Emergency Preparedness</a>
+                </div>
+          </div>
           <a class="main-nav" href="#">Contact</a>
         </nav>
       </div>
     </section>
     
     <section class="element">
-      <h2></h2>
       <h3>Project Listing</h3>
       <h4>Name: item-display</h4>
       <h4>CSS selector:</h4>
@@ -232,31 +218,29 @@
     <!-- Social media sidebar  -->
     <section class="element">
       <h3>Social Media Sidebar</h3>
-      <h4>Name: vertical-social-bar</h4>
+      <h4>Name: social-sidebar</h4>
       <h4>CSS selector:</h4>
-      <p>.vertical-social-bar</p>
+      <p>.social-sidebar</p>
       <h4>Sample code:</h4>
       <code>
-        &lt;div class="vertical-social-bar" aria-label="Social links"&gt;<br>
-        &lt;a href="#"&gt;&lt;img src="img/phone-icon.png" alt="Phone"&gt;&lt;/a&gt;<br>
-        &lt;a href="#"&gt;&lt;img src="img/email-icon.png" alt="Email"&gt;&lt;/a&gt;<br>
+        &lt;div class="social-sidebar" aria-label="Social links"&gt;<br>
+        &lt;a href="tel:+11234567890" aria-label="Phone: +1 (123) 456-7890"&gt;&lt;img src="img/phone-icon.png" alt="Phone"&gt;&lt;span class="tooltiptext"&gt;+1 (123) 456-7890&lt;/span&gt;&lt;/a&gt;<br>
+        &lt;a href="mailto:yza651@sfu.ca" aria-label="Email: yza651@sfu.ca"&gt;&lt;img src="img/email-icon.png" alt="Email"&gt;&lt;span class="tooltiptext"&gt;yza651@sfu.ca&lt;/span&gt;&lt;/a&gt;<br>
         &lt;a href="#"&gt;&lt;img src="img/git-icon.png" alt="Github"&gt;&lt;/a&gt;<br>
         &lt;a href="#"&gt;&lt;img src="img/linkedin-icon.png" alt="Linkedin"&gt;&lt;/a&gt;<br>
         &lt;/div&gt;
       </code>
       <h4>Rendered element:</h4>
-      <div class="vertical-social-bar" aria-label="Social links">
-        <a href="#"><img src="img/phone-icon.png" alt="Phone"></a>
-        <a href="#"><img src="img/email-icon.png" alt="Email"></a>
-        <a href="#"><img src="img/git-icon.png" alt="Github"></a>
-        <a href="#"><img src="img/linkedin-icon.png" alt="Linkedin"></a>
+      <div class="horizontal-social-bar" role="navigation" aria-label="Social links">
+        <a href="tel:+11234567890" aria-label="Phone: +1 (123) 456-7890"><img src="img/phone-icon.png" alt="Phone"><span class="tooltiptext">+1 (123) 456-7890</span></a>
+        <a href="mailto:yza651@sfu.ca" aria-label="Email: yza651@sfu.ca"><img src="img/email-icon.png" alt="Email"><span class="tooltiptext">yza651@sfu.ca</span></a>
+        <a href="https://github.com/KimiYuxinZhang/IAT339-P2/tree/main"><img src="img/git-icon.png" alt="Github"></a>
+        <a href="https://www.linkedin.com/in/kimi-zhang-1b7171261"><img src="img/linkedin-icon.png" alt="Linkedin"></a>
       </div>
     </section>
     
     <!-- Detail Group-->
     <section class="element">
-      <h1></h1>
-      <h2></h2>
       <h3>Detail Group</h3>
       <h4>Name: Project Details</h4>
       <h4>CSS selector:</h4>
@@ -264,23 +248,56 @@
       <h4>Sample code:</h4>
       <code>
         &lt;section class="project-highlights"&gt;<br>
-          &lt;div class="highlight-col"&gt;<br>
-            &lt;h3&gt;Tools Used&lt;/h3&gt;<br>
-            &lt;p&gt;HTML, CSS, Vegalite, D3, Tableau&lt;/p&gt;<br>
-            &lt;a class="button-nav" href="#"&gt;View Repo&lt;/a&gt;<br>
-          &lt;/div&gt;<br>
+        &lt;div class="highlight-col"&gt;<br>
+        &lt;h2&gt;Tools Used&lt;/h2&gt;<br>
+        &lt;p&gt;HTML, CSS, Vegalite, D3, Tableau&lt;/p&gt;<br>
+        &lt;a class="button-nav" href="#"&gt;View Repo&lt;/a&gt;<br>
+        &lt;/div&gt;<br>
         &lt;/section&gt;
       </code>
       <h4>Rendered element:</h4>
       <section class="project-highlights">
         <div class="highlight-col">
-          <h3>Tools Used</h3>
+          <h2>Tools Used</h2>
           <p>HTML, CSS, Vegalite, D3, Tableau</p>
           <a class="button-nav" href="#">View Repo</a>
         </div>
       </section>
     </section>
     
+    <!-- Project Detail Section -->
+    <section class="element">
+      <h3>Project Detail Section</h3>
+      <h4>Name: Project Detail Section</h4>
+      <h4>CSS selector:</h4>
+      <p>.featurette, .featurette-text</p>
+      <h4>Sample code:</h4>
+      <code>
+        &lt;section class="featurette" aria-labelledby="challenge-heading"&gt;<br>
+        &lt;div class=featurette-text"&gt;<br>
+        &lt;h2 id="challenge-heading"&gt;The Heading&lt;/h2&gt;<br>
+        &lt;p&gt;Main content paragraph...&lt;span class="feature-text"&gt;Highlight sentence...&lt;/span&gt;&lt;/p&gt;<br>
+        &lt;/div&gt;<br>
+        &lt;div class="featurette-image"&gt;
+        &lt;figure&gt;&lt;img src="img/ux-0.png" alt="Cover image of the brief from City of Vancouver" loading="lazy"&gt; &lt;figcaption&gt;Design brief issued by the City of Vancouver&lt;/figcaption&gt;&lt;/figure&gt;<br>
+        &lt;/div&gt;<br>
+        &lt;/section&gt;
+      </code>
+      <h4>Rendered element:</h4>
+      <section class="featurette" aria-labelledby="challenge-heading">
+        <div class="featurette-text">
+            <h2 id="challenge-heading">The Heading</h2>
+            <p>Main content paragraph: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.<span class="feature-text"> Highlight sentence: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </span></p>
+        </div>
+        <div class="featurette-image">
+            <figure>
+                <img src="img/ux-0.png" alt="Cover image of the brief from City of Vancouver" loading="lazy">
+                <figcaption>Design brief issued by the City of Vancouver</figcaption>
+            </figure>
+        </div>
+      </section>
+    </section>
+
   </section>
   <!-- // COMBINED ELEMENTS SECTION -->
   
@@ -352,15 +369,6 @@
     <img class="img-showcase" src="img/ux-5.png" alt="Feature 5 screenshot">
   </section>
   
-  <section id="citations">
-    <h2>Citations</h2>
-    
-    <ul>
-      <p>Nothing here to see yet</p>
-    </ul>
-    
-  </section>
-  
   <footer>
     <div class="footer-container">
       <div class="footer-left">
@@ -370,13 +378,20 @@
       
       <div class="footer-center">
         <p class="slogan">Let's create great work together</p>
+        <nav class="footer-nav">
+          <ul>
+            <li><a class="body-link" href="style-guide.html">Style Guide →</a></li>
+            <li><a class="body-link" href="citation.html">Citation →</a></li>
+            <li><a class="body-link" href="https://github.com/KimiYuxinZhang/P3">Github →</a></li>
+          </ul>
+        </nav>
       </div>
       
       <div class="footer-social">
         <a href="#"><img src="img/phone-icon.png" alt="Phone"></a>
         <a href="#"><img src="img/email-icon.png" alt="Email"></a>
-        <a href="#"><img src="img/git-icon.png" alt="Github"></a>
-        <a href="#"><img src="img/linkedin-icon.png" alt="Linkedin"></a>
+        <a href="https://github.com/KimiYuxinZhang/P3"><img src="img/git-icon.png" alt="Github"></a>
+        <a href="www.linkedin.com/in/kimi-zhang-1b7171261"><img src="img/linkedin-icon.png" alt="Linkedin"></a>
       </div>
     </div>
   </footer>
